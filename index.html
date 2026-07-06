@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Learn how to build a Hacker Typer simulator with HTML, CSS, and JavaScript to prank friends with fake hacking.">
+  <meta name="keywords" content="hacker typer, web development, HTML, CSS, JavaScript, tutorial, prank">
+  <meta name="author" content="Makkonen">
+  <title>Hacker Simulator</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Hacker Simulator</h1> 
+    <textarea id="codeOutput" readonly></textarea>
+    <div id="popup" class="popup hidden"></div>
+    <button id="settingsToggle">Settings</button>
+    <div id="settings" class="settings hidden">
+      <label>Code Style: 
+        <select id="codeStyle">
+          <option value="kernel">Linux Kernel</option>
+          <option value="terminal">Terminal</option>
+        </select>
+      </label>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
